@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نور القرآن الكريم</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- رأس الموقع -->
+    <header class="hero">
+
+        <div class="hero-decoration decoration-one">۞</div>
+        <div class="hero-decoration decoration-two">۞</div>
+
+        <div class="hero-controls">
+            <button id="themeButton" class="theme-button" title="الوضع الليلي">
+                ☾
+            </button>
+
+            <div class="font-controls">
+                <button id="decreaseFont" title="تصغير الخط">A-</button>
+                <button id="resetFont" title="الحجم الطبيعي">A</button>
+                <button id="increaseFont" title="تكبير الخط">A+</button>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="mosque-icon">☪</div>
+
+            <h1>نور</h1>
+            <h2>القرآن الكريم</h2>
+
+            <p>كتاب الله .. نور حياتك</p>
+        </div>
+
+        <div class="hero-bottom-pattern"></div>
+
+    </header>
+
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-layout">
+
+        <!-- قائمة السور -->
+        <aside class="sidebar">
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="ابحث عن سورة..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <p id="searchMessage" class="search-message"></p>
+
+            <div id="surahs" class="surah-list">
+
+                <div class="loading">
+                    جاري تحميل السور...
+                </div>
+
+            </div>
+
+            <div class="source-card">
+                <div>
+                    <strong>المصدر:</strong>
+                    <span>Al-Quran Cloud</span>
+                </div>
+
+                <span class="book-icon">▤</span>
+            </div>
+
+        </aside>
+
+
+        <!-- مساحة قراءة القرآن -->
+        <section class="reading-area" id="readingArea">
+
+            <div class="reading-top">
+
+                <button id="back" class="back-button">
+                    ← العودة إلى القائمة
+                </button>
+
+            </div>
+
+            <div class="surah-heading">
+                <span class="ornament">۞</span>
+
+                <div>
+                    <h2 id="surahTitle">سورة الفاتحة</h2>
+                    <p id="surahInfo">7 آيات</p>
+                </div>
+
+                <span class="ornament">۞</span>
+            </div>
+
+
+            <!-- مشغل التلاوة -->
+            <div class="audio-panel">
+
+                <label for="reciterSelect">اختر القارئ</label>
+
+                <select id="reciterSelect">
+                    <option value="ar.alafasy">مشاري العفاسي</option>
+                    <option value="ar.abdurrahmaansudais">عبدالرحمن السديس</option>
+                    <option value="ar.husary">محمود خليل الحصري</option>
+                    <option value="ar.minshawi">محمد صديق المنشاوي</option>
+                </select>
+
+                <button id="playButton" class="play-button">
+                    ▶ تشغيل التلاوة
+                </button>
+
+                <audio id="quranAudio" controls></audio>
+
+                <p id="audioMessage"></p>
+
+            </div>
+
+
+            <!-- البسملة -->
+            <div id="basmala" class="basmala">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+            </div>
+
+
+            <!-- الآيات -->
+            <div id="ayahs" class="ayah-container">
+                <p class="welcome-message">
+                    اختاري سورة من القائمة لبدء القراءة
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- رسالة الأخطاء -->
+    <p id="msg" class="message"></p>
+
+
+    <!-- تذييل الموقع -->
+    <footer class="footer">
+        <span>مشروع : نور القرآن الكريم</span>
+        <span>نسأل الله أن يجعله عملاً نافعاً</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
